@@ -111,9 +111,9 @@ void show_help(int flags)
       ZHELP_LEN);
 
   if (flags&HELP_HEADER)
-    printf("Box %s"USE_TOYBOX(" multicall binary")"%s\n\n",
-      toybox_version, (CFG_TOYBOX && i) ? " (see box --help)"
-      : " (see https://github.com/new-human-shell/box)");
+    printf("Toybox %s"USE_TOYBOX(" multicall binary")"%s\n\n",
+      toybox_version, (CFG_TOYBOX && i) ? " (see toybox --help)"
+      : " (see https://github.com/new-human-shell/toybox)");
 
   for (;;) {
     for (s = help_data; i--; s += strlen(s)+1);
@@ -192,7 +192,7 @@ void check_help(char **arg)
     *toybuf = 0;
     if (flags&TOYFLAG_AUTOCONF)
       sprintf(toybuf, " (is not GNU %s 9.0)", toys.which->name);
-    xprintf("box %s%s\n", toybox_version, toybuf);
+    xprintf("toybox %s%s\n", toybox_version, toybuf);
     xexit();
   }
 }

@@ -73,7 +73,7 @@ def check(binary):
                     raise
                 break
         else:
-            raise AssertionError("Box did not exit")
+            raise AssertionError("Toybox did not exit")
         _, status = os.waitpid(child, 0)
         child = 0
         assert status == 0, status
@@ -85,5 +85,5 @@ def check(binary):
 
 
 if __name__ == "__main__":
-    check(os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else "./box"))
-    print("PASS: Box cursor editing, Ctrl-L, history, Ctrl-C and Tab completion")
+    check(os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else "./toybox"))
+    print("PASS: Toybox cursor editing, Ctrl-L, history, Ctrl-C and Tab completion")

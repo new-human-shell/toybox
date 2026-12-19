@@ -10,7 +10,7 @@
 
 export CROSS_COMPILE CFLAGS OPTIMIZE LDOPTIMIZE CC HOSTCC V STRIP ASAN
 
-all: box
+all: toybox box
 
 box: toybox
 	ln -sf toybox $@
